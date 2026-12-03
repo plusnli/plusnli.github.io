@@ -144,7 +144,7 @@ Shuang Zhou\*, Wenya Xie\*, **Jiaxi Li\***, Zaifu Zhan, Meijia Song, Han Yang, .
 
 [GraphVerse: A Comprehensive Visual Graph Reasoning Benchmark for Multimodal Large Language Models](https://aclanthology.org/2026.emnlp-main.1989/)<br>
 Yuanfu Sun\*, Yuanhang Ren\*, Kang Li\*, Chuanhao Ji, **Jiaxi Li**, Jiajin Liu, Ninghao Liu, Qiaoyu Tan<br>
-*EMNLP 2026 (Main Conference)*. [[pdf](https://aclanthology.org/2026.emnlp-main.1989.pdf)] [[code](https://github.com/sunyuanfu/GraphVerse)]
+*EMNLP 2026 (Main Conference)*. [[pdf](https://aclanthology.org/2026.emnlp-main.1989.pdf)]
 
 </div>
 </div>
