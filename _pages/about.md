@@ -37,7 +37,7 @@ I am actively seeking and open to any <span style="color:red"><strong><em>intern
 
 [Forth-and-Back: Experiential Learning for Self-Evolving Agents through Back-propagated Failure Attribution](https://arxiv.org/abs/2612.12383)<br>
 **Jiaxi Li**, Huaqin Zhao, Zhisheng Qi, Haowen Xu, Bing He, Zhongzhi Li, Ninghao Liu, Yu Wang, Jin Lu<br>
-*Preprint*. [[pdf](https://arxiv.org/pdf/2612.12383)]
+*Preprint*. [[pdf](https://arxiv.org/pdf/2612.12383)] [[code](https://github.com/plusnli/Forth-and-Back)]
 
 </div>
 </div>
